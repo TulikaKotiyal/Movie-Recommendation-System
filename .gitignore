@@ -102,7 +102,6 @@ celerybeat.pid
 *.sage.py
 
 # Environments
-.env
 .venv
 env/
 venv/
@@ -132,7 +131,6 @@ dmypy.json
 .idea
 
 # if using VScode
-.vscode
 
 # add secret keys or API keys here
 configs/secrets.yaml
@@ -141,3 +139,9 @@ configs/secrets.yaml
 
 
 
+temp_auto_push.bat
+temp_interactive_push.bat
+.gitignore
+branch_structure.json
+config.bat
+node_modules
